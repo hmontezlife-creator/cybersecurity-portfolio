@@ -73,4 +73,5 @@ To improve its security posture and better protect sensitive information, Botium
 - Compliance frameworks: PCI DSS, GDPR, SOC 1/SOC 2
 
 ## Files
-- [Completed checklist (Word)](Botium_Toys_Controls_and_Compliance_Checklist.docx)
+- [Completed controls and compliance checklist (PDF)](Botium_Toys_Controls_and_Compliance_Checklist.pdf) ([Word version](Botium_Toys_Controls_and_Compliance_Checklist.docx))
+- [Full security audit write-up (PDF)](Botium_Toys_Security_Audit.pdf) ([Word version](Botium_Toys_Security_Audit.docx))
