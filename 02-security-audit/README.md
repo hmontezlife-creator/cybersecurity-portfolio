@@ -71,3 +71,6 @@ To improve its security posture and better protect sensitive information, Botium
 - Risk assessment review
 - Control categories and types (administrative, technical, physical; preventative, detective, corrective, deterrent)
 - Compliance frameworks: PCI DSS, GDPR, SOC 1/SOC 2
+
+## Files
+- [Completed checklist (Word)](Botium_Toys_Controls_and_Compliance_Checklist.docx)
