@@ -10,7 +10,7 @@ _Add your professional statement summary here (see project 01)._
 | Project | Status |
 |---|---|
 | [Drafting a professional statement](01-professional-statement/) | Not started |
-| [Conducting a security audit](02-security-audit/) | Not started |
+| [Conducting a security audit](02-security-audit/) | Complete |
 | [Analyzing network structure and security](03-network-analysis/) | Not started |
 | [Using Linux commands to manage file permissions](04-linux-file-permissions/) | Not started |
 | [Applying filters to SQL queries](05-sql-filters/) | Not started |
