@@ -5,6 +5,21 @@ Welcome! This portfolio showcases the projects, labs, and skills I'm building th
 ## About me
 _Add your professional statement summary here (see project 01)._
 
+## Certificate progress
+**Google Cybersecurity Professional Certificate**: 2 of 9 courses complete
+
+| # | Course | Status |
+|---|---|---|
+| 1 | Foundations of Cybersecurity | ✅ Complete |
+| 2 | Play It Safe: Manage Security Risks | ✅ Complete |
+| 3 | Connect and Protect: Networks and Network Security | ⏳ Up next |
+| 4 | Tools of the Trade: Linux and SQL | Not started |
+| 5 | Assets, Threats, and Vulnerabilities | Not started |
+| 6 | Sound the Alarm: Detection and Response | Not started |
+| 7 | Automate Cybersecurity Tasks with Python | Not started |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | Not started |
+| 9 | Accelerate Your Job Search with AI | Not started |
+
 ## Projects
 
 | Project | Status |
