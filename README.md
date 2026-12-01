@@ -29,16 +29,16 @@ Covered so far: cybersecurity networking, DHCP (including failover and APIPA), I
 
 ### Google Cybersecurity Professional Certificate — In progress
 
-Foundations of Cybersecurity and Play It Safe: Manage Security Risks are complete. Connect and Protect: Networks and Network Security is next.
+Foundations of Cybersecurity, Play It Safe: Manage Security Risks, and Connect and Protect: Networks and Network Security are complete. Tools of the Trade: Linux and SQL is in progress (~50%).
 
-**Progress:** 2 of 9 courses complete
+**Progress:** 3 of 9 courses complete
 
 | # | Course | Status |
 |---|---|---|
 | 1 | Foundations of Cybersecurity | ✅ Complete |
 | 2 | Play It Safe: Manage Security Risks | ✅ Complete |
-| 3 | Connect and Protect: Networks and Network Security | ⏳ Up next |
-| 4 | Tools of the Trade: Linux and SQL | Not started |
+| 3 | Connect and Protect: Networks and Network Security | ✅ Complete |
+| 4 | Tools of the Trade: Linux and SQL | ⏳ In progress (~50%) |
 | 5 | Assets, Threats, and Vulnerabilities | Not started |
 | 6 | Sound the Alarm: Detection and Response | Not started |
 | 7 | Automate Cybersecurity Tasks with Python | Not started |
@@ -71,7 +71,7 @@ Tampermonkey userscripts and Stream Deck automations.
 
 ## Roadmap
 
-- Complete the Google Cybersecurity Professional Certificate
+- Finish Tools of the Trade: Linux and SQL, then complete the remaining Google Cybersecurity Professional Certificate courses
 - Complete ThinkCloudly SOC Analysis Training
 - Earn CompTIA Security+ (SY0-701) — expected February 2027
 - Build upcoming SIEM labs in Splunk and Microsoft Sentinel
