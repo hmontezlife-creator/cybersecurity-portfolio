@@ -1,12 +1,37 @@
 # Hector Montez – Cybersecurity Portfolio
 
-Welcome! This portfolio showcases the projects, labs, and skills I'm building through my cybersecurity certificate program.
+**Aspiring Tier 1 SOC Analyst (Remote)** · San Antonio, TX
+
+Welcome! This portfolio showcases the projects, labs, and skills I am building as I prepare for a Tier 1 Security Operations Center (SOC) analyst role.
 
 ## About me
-_Add your professional statement summary here (see project 01)._
 
-## Certificate progress
-**Google Cybersecurity Professional Certificate**: 2 of 9 courses complete
+I am an aspiring Tier 1 SOC analyst with a project-based Full Stack Network Associate (FSNA) credential, active SOC analysis training, and a growing lab portfolio in networking, security frameworks, and incident documentation.
+
+I bring 30 years in highly regulated, high-volume operations and team leadership (compliance, KPI/data analysis, training 40+ staff).
+
+## Certifications and training
+
+### NGT Academy Full Stack Network Associate (FSNA) — Earned
+
+Project-based, CCNA-level credential with hands-on virtual lab assessments. Topics covered:
+
+- Networking fundamentals: OSI and TCP/IP models, ARP, IPv4 addressing and subnetting
+- Switching: switch configuration, VLANs, and trunking
+- Routing: static routing and OSPF, EIGRP, and RIP via the Cisco IOS CLI
+- Network security: securing network devices, basic firewall rules and ACLs, VPNs, and access control
+- Wireless and VoIP basics
+- Troubleshooting with Cisco Packet Tracer, Wireshark, and syslog
+
+### ThinkCloudly SOC Analysis Training (40-hour program) — In progress
+
+Covered so far: cybersecurity networking, DHCP (including failover and APIPA), IPv4 and IPv6 addressing, private address ranges, NAT, and Linux.
+
+### Google Cybersecurity Professional Certificate — In progress
+
+Foundations of Cybersecurity and Play It Safe: Manage Security Risks are complete. Connect and Protect: Networks and Network Security is next.
+
+**Progress:** 2 of 9 courses complete
 
 | # | Course | Status |
 |---|---|---|
@@ -19,6 +44,37 @@ _Add your professional statement summary here (see project 01)._
 | 7 | Automate Cybersecurity Tasks with Python | Not started |
 | 8 | Put It to Work: Prepare for Cybersecurity Jobs | Not started |
 | 9 | Accelerate Your Job Search with AI | Not started |
+
+### CompTIA Security+ (SY0-701) — In progress
+
+Expected February 2027.
+
+## Skills and tools
+
+### Hands-on
+
+- Networking: OSI/TCP-IP, ARP, IPv4 addressing and subnetting, switch configuration, VLANs, trunking, static routing, OSPF/EIGRP/RIP (Cisco IOS CLI), basic firewall rules and ACLs, VPNs, and access control
+- Packet analysis and labs: Wireshark, Cisco Packet Tracer
+- Linux command line
+
+### Currently learning
+
+Splunk, Microsoft Sentinel, Security Onion, tcpdump, Python, SQL, Bash, and Windows Event Logs.
+
+### Concepts
+
+Alert triage, incident response lifecycle, phishing analysis, log analysis, NIST CSF, risk assessment, and HIPAA/PII data protection.
+
+### Workflow automation
+
+Tampermonkey userscripts and Stream Deck automations.
+
+## Roadmap
+
+- Complete the Google Cybersecurity Professional Certificate
+- Complete ThinkCloudly SOC Analysis Training
+- Earn CompTIA Security+ (SY0-701) — expected February 2027
+- Build upcoming SIEM labs in Splunk and Microsoft Sentinel
 
 ## Projects
 
@@ -34,16 +90,9 @@ _Add your professional statement summary here (see project 01)._
 | [Importing and parsing a text file in a security-related scenario](08-python-text-parsing/) | Not started |
 | [Creating or revising a resume](09-resume/) | Not started |
 
-## Skills and tools
-- Linux command line
-- SQL
-- Python
-- Network security fundamentals
-- Security frameworks and audits
-- Incident response
-
 ## Contact
+
+- Email: hmontezlife@gmail.com
 - LinkedIn: _add link_
-- Email: _add email_
 
 > Note: No private, copyrighted, or proprietary documents are included in this portfolio.
