@@ -93,6 +93,6 @@ Tampermonkey userscripts and Stream Deck automations.
 ## Contact
 
 - Email: hmontezlife@gmail.com
-- LinkedIn: _add link_
+- LinkedIn: [linkedin.com/in/hector-montez-980572113](https://www.linkedin.com/in/hector-montez-980572113/)
 
 > Note: No private, copyrighted, or proprietary documents are included in this portfolio.
