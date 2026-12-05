@@ -80,10 +80,10 @@ Tampermonkey userscripts and Stream Deck automations.
 
 | Project | Status |
 |---|---|
-| [Drafting a professional statement](01-professional-statement/) | Not started |
+| [Drafting a professional statement](01-professional-statement/) | Complete |
 | [Conducting a security audit](02-security-audit/) | Complete |
 | [Analyzing network structure and security](03-network-analysis/) | Not started |
-| [Using Linux commands to manage file permissions](04-linux-file-permissions/) | Not started |
+| [Using Linux commands to manage file permissions](04-linux-file-permissions/) | Complete |
 | [Applying filters to SQL queries](05-sql-filters/) | Not started |
 | [Identifying vulnerabilities for a small business](06-vulnerability-assessment/) | Not started |
 | [Documenting incidents with an incident handler's journal](07-incident-handlers-journal/) | Not started |
