@@ -29,18 +29,18 @@ Covered so far: cybersecurity networking, DHCP (including failover and APIPA), I
 
 ### Google Cybersecurity Professional Certificate — In progress
 
-Foundations of Cybersecurity, Play It Safe: Manage Security Risks, and Connect and Protect: Networks and Network Security are complete. Tools of the Trade: Linux and SQL is in progress (~50%).
+Foundations of Cybersecurity, Play It Safe: Manage Security Risks, Connect and Protect: Networks and Network Security, Tools of the Trade: Linux and SQL, and Assets, Threats, and Vulnerabilities are complete. Sound the Alarm: Detection and Response is in progress.
 
-**Progress:** 3 of 9 courses complete
+**Progress:** 5 of 9 courses complete
 
 | # | Course | Status |
 |---|---|---|
 | 1 | Foundations of Cybersecurity | ✅ Complete |
 | 2 | Play It Safe: Manage Security Risks | ✅ Complete |
 | 3 | Connect and Protect: Networks and Network Security | ✅ Complete |
-| 4 | Tools of the Trade: Linux and SQL | ⏳ In progress (~50%) |
-| 5 | Assets, Threats, and Vulnerabilities | Not started |
-| 6 | Sound the Alarm: Detection and Response | Not started |
+| 4 | Tools of the Trade: Linux and SQL | ✅ Complete |
+| 5 | Assets, Threats, and Vulnerabilities | ✅ Complete |
+| 6 | Sound the Alarm: Detection and Response | ⏳ In progress |
 | 7 | Automate Cybersecurity Tasks with Python | Not started |
 | 8 | Put It to Work: Prepare for Cybersecurity Jobs | Not started |
 | 9 | Accelerate Your Job Search with AI | Not started |
@@ -71,7 +71,7 @@ Tampermonkey userscripts and Stream Deck automations.
 
 ## Roadmap
 
-- Finish Tools of the Trade: Linux and SQL, then complete the remaining Google Cybersecurity Professional Certificate courses
+- Complete the remaining Google Cybersecurity Professional Certificate courses (currently on Course 6: Sound the Alarm: Detection and Response)
 - Complete ThinkCloudly SOC Analysis Training
 - Earn CompTIA Security+ (SY0-701) — expected February 2027
 - Build upcoming SIEM labs in Splunk and Microsoft Sentinel
