@@ -86,7 +86,7 @@ Tampermonkey userscripts and Stream Deck automations.
 | [Using Linux commands to manage file permissions](04-linux-file-permissions/) | Complete |
 | [Applying filters to SQL queries](05-sql-filters/) | Complete |
 | [Identifying vulnerabilities for a small business](06-vulnerability-assessment/) | Not started |
-| [Documenting incidents with an incident handler's journal](07-incident-handlers-journal/) | Not started |
+| [Documenting incidents with an incident handler's journal](07-incident-handlers-journal/) | Complete |
 | [Importing and parsing a text file in a security-related scenario](08-python-text-parsing/) | Not started |
 | [Creating or revising a resume](09-resume/) | Not started |
 
