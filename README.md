@@ -27,11 +27,11 @@ Project-based, CCNA-level credential with hands-on virtual lab assessments. Topi
 
 Covered so far: cybersecurity networking, DHCP (including failover and APIPA), IPv4 and IPv6 addressing, private address ranges, NAT, and Linux.
 
-### Google Cybersecurity Professional Certificate — In progress
+### Google Cybersecurity Professional Certificate — Earned (December 2026)
 
-Foundations of Cybersecurity, Play It Safe: Manage Security Risks, Connect and Protect: Networks and Network Security, Tools of the Trade: Linux and SQL, and Assets, Threats, and Vulnerabilities are complete. Sound the Alarm: Detection and Response is in progress.
+Completed all nine courses, covering security foundations, risk management, network security, Linux and SQL, assets, threats, and vulnerabilities, detection and response, Python automation, and career preparation.
 
-**Progress:** 5 of 9 courses complete
+**Progress:** 9 of 9 courses complete
 
 | # | Course | Status |
 |---|---|---|
@@ -40,14 +40,14 @@ Foundations of Cybersecurity, Play It Safe: Manage Security Risks, Connect and P
 | 3 | Connect and Protect: Networks and Network Security | ✅ Complete |
 | 4 | Tools of the Trade: Linux and SQL | ✅ Complete |
 | 5 | Assets, Threats, and Vulnerabilities | ✅ Complete |
-| 6 | Sound the Alarm: Detection and Response | ⏳ In progress |
-| 7 | Automate Cybersecurity Tasks with Python | Not started |
-| 8 | Put It to Work: Prepare for Cybersecurity Jobs | Not started |
-| 9 | Accelerate Your Job Search with AI | Not started |
+| 6 | Sound the Alarm: Detection and Response | ✅ Complete |
+| 7 | Automate Cybersecurity Tasks with Python | ✅ Complete |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | ✅ Complete |
+| 9 | Accelerate Your Job Search with AI | ✅ Complete |
 
 ### CompTIA Security+ (SY0-701) — In progress
 
-Expected February 2027.
+Expected January 2027.
 
 ## Skills and tools
 
@@ -71,9 +71,9 @@ Tampermonkey userscripts and Stream Deck automations.
 
 ## Roadmap
 
-- Complete the remaining Google Cybersecurity Professional Certificate courses (currently on Course 6: Sound the Alarm: Detection and Response)
+- Add the remaining Google Cybersecurity Professional Certificate portfolio project (Python file updates)
 - Complete ThinkCloudly SOC Analysis Training
-- Earn CompTIA Security+ (SY0-701) — expected February 2027
+- Earn CompTIA Security+ (SY0-701) — expected January 2027
 - Build upcoming SIEM labs in Splunk and Microsoft Sentinel
 
 ## Projects
@@ -82,13 +82,13 @@ Tampermonkey userscripts and Stream Deck automations.
 |---|---|
 | [Drafting a professional statement](01-professional-statement/) | Complete |
 | [Conducting a security audit](02-security-audit/) | Complete |
-| [Analyzing network structure and security](03-network-analysis/) | Not started |
+| [Analyzing network structure and security](03-network-analysis/) | Complete |
 | [Using Linux commands to manage file permissions](04-linux-file-permissions/) | Complete |
 | [Applying filters to SQL queries](05-sql-filters/) | Complete |
-| [Identifying vulnerabilities for a small business](06-vulnerability-assessment/) | Not started |
+| [Identifying vulnerabilities for a small business](06-vulnerability-assessment/) | Complete |
 | [Documenting incidents with an incident handler's journal](07-incident-handlers-journal/) | Complete |
 | [Importing and parsing a text file in a security-related scenario](08-python-text-parsing/) | Not started |
-| [Creating or revising a resume](09-resume/) | Not started |
+| [Creating or revising a resume](09-resume/) | Complete |
 
 ## Contact
 
